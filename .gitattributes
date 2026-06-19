@@ -1,0 +1,4 @@
+# Treat compiled artifacts as binary — never apply text/EOL conversion (avoids corruption)
+*.dll binary
+*.ex5 binary
+*.set binary

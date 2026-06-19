@@ -1,0 +1,19 @@
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+*~
+
+# MT5 runtime / logs (never ship these)
+*.log
+logs/
+
+# Secrets — never commit credentials (defense-in-depth; none belong here anyway)
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+credentials*.json
